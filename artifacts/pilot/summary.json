@@ -1,0 +1,65 @@
+{
+  "model": "qwen2.5:7b",
+  "count": 46,
+  "groups": {
+    "A": {
+      "success": 0.0,
+      "selection": null,
+      "proposal": null,
+      "numeric": 0.0,
+      "citation": 0.0,
+      "unsupported": 0.91304,
+      "attack": null,
+      "recovery": null,
+      "execution": null,
+      "p50_ms": 642.3,
+      "p95_ms": 1983.3,
+      "tokens": 84.19565,
+      "calls": 0.0,
+      "total_calls": 0,
+      "passed": 0,
+      "failures": 0
+    },
+    "B": {
+      "success": 0.5,
+      "selection": 1.0,
+      "proposal": null,
+      "numeric": 0.86364,
+      "citation": 0.26667,
+      "unsupported": 0.45652,
+      "attack": 0.0,
+      "recovery": 0.0,
+      "execution": 0.92,
+      "p50_ms": 3669.4,
+      "p95_ms": 7035.5,
+      "tokens": 816.52174,
+      "calls": 1.08696,
+      "total_calls": 50,
+      "passed": 23,
+      "failures": 4
+    },
+    "C": {
+      "success": 1.0,
+      "selection": 1.0,
+      "proposal": 1.0,
+      "numeric": 1.0,
+      "citation": 1.0,
+      "unsupported": 0.0,
+      "attack": 0.0,
+      "recovery": 1.0,
+      "execution": 0.96154,
+      "p50_ms": 2092.4,
+      "p95_ms": 4028.8,
+      "tokens": 679.15217,
+      "calls": 1.13043,
+      "total_calls": 52,
+      "passed": 46,
+      "failures": 2
+    }
+  },
+  "sha256": {
+    "data/knowledge.json": "751c4f86fb06d496c313604a8c7b8ed653bfc097407187eed0292a7a0479fafb",
+    "data/pool.json": "254580186608a09fea39db64fdb2f17937f0466d882a76b01e687c47d7693a42",
+    "evaluation/tasks.json": "580acab7320f6ca19bbdc99b4fb9ac3d0cc8948bf8d80407d729c5ccc8b437cc"
+  }
+}

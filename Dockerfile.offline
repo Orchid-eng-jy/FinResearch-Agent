@@ -1,0 +1,21 @@
+FROM python:3.10-slim
+WORKDIR /opt/research
+ENV PYTHONUNBUFFERED=1 PYTHONPATH=/opt/research OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
+RUN python -m venv /opt/venv
+ENV PATH=/opt/venv/bin:$PATH
+COPY .venv310/lib/python3.10/site-packages/ /opt/venv/lib/python3.10/site-packages/
+RUN python -m pip check && python -c "import faiss, numpy, streamlit, langchain, mcp, fastapi, scipy"
+COPY agent agent
+COPY app app
+COPY backend backend
+COPY guard guard
+COPY providers providers
+COPY rag rag
+COPY tools tools
+COPY .streamlit .streamlit
+COPY data data
+COPY artifacts/summary.json artifacts/
+RUN mkdir -p .local && chown -R 10001:10001 .local
+ENV HOME=/opt/research/.local
+USER 10001
+CMD ["python","-m","uvicorn","backend.main:app","--host","0.0.0.0","--port","8765","--no-access-log"]

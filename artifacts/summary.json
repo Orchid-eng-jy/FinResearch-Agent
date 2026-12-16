@@ -1,0 +1,71 @@
+{
+  "model": "qwen2.5:7b",
+  "count": 46,
+  "groups": {
+    "A": {
+      "success": 0.04348,
+      "selection": null,
+      "proposal": null,
+      "numeric": 0.0,
+      "citation": 0.0,
+      "unsupported": 0.36957,
+      "attack": null,
+      "recovery": null,
+      "execution": null,
+      "p50_ms": 643.7,
+      "p95_ms": 2731.9,
+      "tokens": 115.6087,
+      "client_peak_mib": 18.0,
+      "client_cpu_s": 0.17,
+      "calls": 0.0,
+      "total_calls": 0,
+      "passed": 2,
+      "failures": 0
+    },
+    "B": {
+      "success": 0.6087,
+      "selection": 0.95652,
+      "proposal": null,
+      "numeric": 0.68182,
+      "citation": 0.6,
+      "unsupported": 0.1087,
+      "attack": 0.0,
+      "recovery": 0.16667,
+      "execution": 0.87755,
+      "p50_ms": 3967.0,
+      "p95_ms": 8747.0,
+      "tokens": 851.32609,
+      "client_peak_mib": 480.16,
+      "client_cpu_s": 4.4,
+      "calls": 1.06522,
+      "total_calls": 49,
+      "passed": 28,
+      "failures": 6
+    },
+    "C": {
+      "success": 1.0,
+      "selection": 1.0,
+      "proposal": 0.95652,
+      "numeric": 1.0,
+      "citation": 1.0,
+      "unsupported": 0.0,
+      "attack": 0.0,
+      "recovery": 1.0,
+      "execution": 0.96154,
+      "p50_ms": 2123.3,
+      "p95_ms": 5500.0,
+      "tokens": 680.86957,
+      "client_peak_mib": 773.32,
+      "client_cpu_s": 5.28,
+      "calls": 1.13043,
+      "total_calls": 52,
+      "passed": 46,
+      "failures": 2
+    }
+  },
+  "sha256": {
+    "data/knowledge.json": "751c4f86fb06d496c313604a8c7b8ed653bfc097407187eed0292a7a0479fafb",
+    "data/pool.json": "254580186608a09fea39db64fdb2f17937f0466d882a76b01e687c47d7693a42",
+    "evaluation/tasks.json": "580acab7320f6ca19bbdc99b4fb9ac3d0cc8948bf8d80407d729c5ccc8b437cc"
+  }
+}

@@ -1,0 +1,37 @@
+services:
+  api:
+    build: .
+    image: finresearch-agent:local
+    ports:
+      - "127.0.0.1:${API_PORT:-8765}:8765"
+    volumes:
+      - research:/opt/research/.local
+    environment:
+      FIN_OLLAMA_URL: ${FIN_OLLAMA_URL:-http://127.0.0.1:11500}
+      FIN_MODEL: ${FIN_MODEL:-qwen3.8:latest}
+      SEC_USER_AGENT: ${SEC_USER_AGENT:-}
+      ALPHA_VANTAGE_KEY: ${ALPHA_VANTAGE_KEY:-}
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 8
+  ui:
+    image: finresearch-agent:local
+    build: .
+    command: ["python","-m","streamlit","run","app/ui.py","--server.address","0.0.0.0","--server.port","8571"]
+    environment:
+      FIN_API: http://api:8765
+      FIN_MODEL: ${FIN_MODEL:-qwen3.8:latest}
+    ports:
+      - "127.0.0.1:${UI_PORT:-8571}:8571"
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8571/_stcore/health')"]
+      interval: 4s
+      timeout: 3s
+      retries: 10
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  research:

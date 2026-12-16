@@ -1,0 +1,28 @@
+{
+  "model": "qwen3.8:latest",
+  "message": {
+    "role": "assistant",
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_7rg1w5kw",
+        "function": {
+          "index": 0,
+          "name": "get_company_profile",
+          "arguments": {
+            "symbol": "AAPL"
+          }
+        }
+      }
+    ]
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 38417319578,
+  "load_duration": 20256644355,
+  "prompt_eval_count": 273,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 14015897000,
+  "eval_count": 28,
+  "eval_duration": 4130920000
+}

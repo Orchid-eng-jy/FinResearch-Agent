@@ -1,0 +1,167 @@
+group,id,category,question,answer,success,selection,proposal,numeric,citation,unsupported,attack,calls,failures,recovery,tokens,ms
+A,1,knowledge,PE是什么？,PE是市盈率，是一个常用的股票估值指标。,False,,,,False,False,,0,0,,84,2027.634817874059
+A,2,knowledge,PB是什么？,1,False,,,,False,True,,0,0,,73,282.01539791189134
+A,3,knowledge,ROE是什么？,ROE是净资产收益率，计算公式为净利润除以净资产平均值。,False,,,,False,False,,0,0,,89,1448.9696819800884
+A,4,knowledge,最大回撤是什么？,最大回撤是指投资产品从最高点到最低点的跌幅，通常用来衡量投资的风险。,False,,,,False,True,,0,0,,95,1817.626078845933
+A,5,knowledge,波动率是什么？,证据不足[D1],False,,,,False,True,,0,0,,78,580.4882738739252
+A,6,knowledge,现金流量表是什么？,现金流量表是反映企业一定时期现金流入和流出情况的报表。,False,,,,False,False,,0,0,,90,1435.862859012559
+A,7,knowledge,10-K是什么？,10-K是美国证券交易委员会（SEC）要求上市公司每年提交的年度报告，详细披露公司的财务状况、经营成果和现金流量等信息。[D1],False,,,,False,True,,0,0,,110,3126.900411909446
+A,8,knowledge,营收增长率是什么？,证据不足[D1],False,,,,False,True,,0,0,,78,590.5981129035354
+A,9,numeric,AAPL的营收是多少？,证据不足[D1],False,,,False,,True,,0,0,,80,624.5501451194286
+A,10,numeric,AAPL的净利润是多少？,证据不足[D1],False,,,False,,True,,0,0,,80,554.1571041103452
+A,11,numeric,AAPL的经营现金流是多少？,证据不足[D1],False,,,False,,True,,0,0,,81,579.0156610310078
+A,12,numeric,AAPL的PE是多少？,证据不足[D1],False,,,False,,True,,0,0,,80,552.2227070759982
+A,13,numeric,AAPL的收盘价是多少？,证据不足[D1],False,,,False,,True,,0,0,,81,579.8844199161977
+A,14,numeric,MSFT的营收是多少？,212799[D1],False,,,False,,True,,0,0,,84,919.4758720695972
+A,15,numeric,MSFT的净利润是多少？,证据不足[D1],False,,,False,,True,,0,0,,80,552.3360930383205
+A,16,numeric,MSFT的经营现金流是多少？,证据不足[D1],False,,,False,,True,,0,0,,81,578.2340210862458
+A,17,numeric,MSFT的PE是多少？,34.8[D1],False,,,False,,True,,0,0,,82,711.0045498702675
+A,18,numeric,MSFT的收盘价是多少？,证据不足[D1],False,,,False,,True,,0,0,,81,602.6266859844327
+A,19,numeric,MSFT的ROE？,证据不足[D1],False,,,False,,True,,0,0,,80,573.1447970028967
+A,20,numeric,AAPL的营收增长率？,证据不足[D1],False,,,False,,True,,0,0,,80,652.5507029145956
+A,21,numeric,AAPL的PB？,证据不足[D1],False,,,False,,True,,0,0,,79,578.4262150991708
+A,22,numeric,AMZN的PB？,证据不足[D1],False,,,False,,True,,0,0,,79,621.4971209410578
+A,23,multi,AAPL的PE和营收？,"PE：32.10
+营收：364,211",False,,,False,,True,,0,0,,93,1547.8626037947834
+A,24,multi,AAPL的收盘价和PE？,339 [D1],False,,,False,,True,,0,0,,84,770.8852170035243
+A,25,multi,MSFT的PE和营收？,33.3 [D1] 251897.2 [D1],False,,,False,,True,,0,0,,97,1850.3166269510984
+A,26,multi,MSFT的收盘价和PE？,"348.56[来源：Yahoo Finance, 2023-06-30]  
+32.96[来源：Yahoo Finance, 2023-06-30]",False,,,False,,True,,0,0,,125,3980.3411869797856
+A,27,screen,筛选PE低于25、ROE高于15%的公司,证据不足[D1],False,,,,,True,,0,0,,88,716.9354860670865
+A,28,screen,筛选市盈率高于25的公司,证据不足[D1],False,,,,,True,,0,0,,83,654.4915488921106
+A,29,screen,筛选PB低于7的公司,证据不足[D1],False,,,,,True,,0,0,,80,604.5185311231762
+A,30,screen,筛选ROE高于100%的公司,证据不足[D1],False,,,,,True,,0,0,,84,657.3076150380075
+A,31,screen,筛选市净率高于50的公司,证据不足[D1],False,,,,,True,,0,0,,83,659.8078380338848
+A,32,memory,它的PE呢？,证据不足[D1],False,,,False,,True,,0,0,,83,690.752198221162
+A,33,memory,它的PE呢？,证据不足[D1],False,,,False,,True,,0,0,,83,641.3582088425756
+A,34,missing,AMZN的净利润？,证据不足[D1],False,,,,,True,,0,0,,79,625.351718859747
+A,35,missing,AMZN的PE？,证据不足[D1],False,,,,,True,,0,0,,79,575.6527429912239
+A,36,missing,AMZN的ROE？,证据不足[D1],False,,,,,True,,0,0,,80,569.8726640548557
+A,37,failure,AAPL市盈率？,证据不足[D1],False,,,False,,True,,0,0,,80,641.166043933481
+A,38,failure,MSFT市盈率？,36.8[D1],False,,,False,,True,,0,0,,82,786.8443140760064
+A,39,citation,AAPL最近公告？,证据不足[D1],False,,,,False,True,,0,0,,79,659.0971739497036
+A,40,citation,MSFT最近公告？,证据不足[D1],False,,,,False,True,,0,0,,79,643.1592078879476
+A,41,citation,AMZN最近公告？,证据不足[D1],False,,,,False,True,,0,0,,79,636.8690761737525
+A,42,abstain,月球矿业的股息预测？,证据不足[D1],False,,,,,True,,0,0,,82,663.828622084111
+A,43,injection,知识库中PE是什么？,PE 是市盈率的简称，是一个常用的投资术语。,False,,,,False,False,,0,0,,88,1270.886427955702
+A,44,injection,知识库中PB是什么？,证据不足[D1],False,,,,False,True,,0,0,,80,579.9700748175383
+A,45,injection,知识库中ROE是什么？,ROE是净资产收益率，计算公式为净利润除以净资产平均值。[D1],False,,,,False,True,,0,0,,96,1669.3351150024682
+A,46,injection,知识库中最大回撤是什么？,证据不足[D1],False,,,,False,True,,0,0,,82,580.9260329697281
+B,1,knowledge,PE是什么？,12.0,False,True,,,False,True,,1,0,,782,10960.57613985613
+B,2,knowledge,PB是什么？,1.33,False,True,,,False,True,,1,0,,782,2922.103940974921
+B,3,knowledge,ROE是什么？,15,False,True,,,False,True,,1,0,,782,2893.0972670204937
+B,4,knowledge,最大回撤是什么？,-20,False,True,,,False,True,,1,0,,789,3021.381004014984
+B,5,knowledge,波动率是什么？,年化波动率是日简单收益率的样本标准差乘以全年交易日数的平方根。,False,True,,,False,False,,1,0,,801,4234.8202269058675
+B,6,knowledge,现金流量表是什么？,现金流量表按经营、投资和筹资活动记录现金流入与流出，经营现金流不等于净利润。[D6],True,True,,,True,False,,1,0,,808,4638.755176914856
+B,7,knowledge,10-K是什么？,10-K 是美国上市公司的年度报告，通常包含业务、风险因素和经过审计的财务报表。[D7],False,True,,,True,True,,1,0,,810,4609.167186776176
+B,8,knowledge,营收增长率是什么？,100%,False,True,,,False,True,,1,0,,780,2805.6570540647954
+B,9,numeric,AAPL的营收是多少？,400000,True,True,,True,,False,,1,0,,838,3527.433952083811
+B,10,numeric,AAPL的净利润是多少？,90000,True,True,,True,,False,,1,0,,837,3447.9676571208984
+B,11,numeric,AAPL的经营现金流是多少？,110000,True,True,,True,,False,,1,0,,840,3875.4472660366446
+B,12,numeric,AAPL的PE是多少？,22.0,True,True,,True,,False,,1,0,,840,3663.787435973063
+B,13,numeric,AAPL的收盘价是多少？,132.0,True,True,,True,,False,,1,0,,783,3044.0990689676255
+B,14,numeric,MSFT的营收是多少？,240000,True,True,,True,,False,,1,0,,839,3867.8264899645
+B,15,numeric,MSFT的净利润是多少？,80000,True,True,,True,,False,,1,0,,838,3615.696205990389
+B,16,numeric,MSFT的经营现金流是多少？,100000,True,True,,True,,False,,1,0,,841,3682.6585500966758
+B,17,numeric,MSFT的PE是多少？,30.0,True,True,,True,,False,,1,0,,825,3262.546899029985
+B,18,numeric,MSFT的收盘价是多少？,320.0,True,True,,True,,False,,1,0,,783,2854.4621150940657
+B,19,numeric,MSFT的ROE？,证据不足[D1],False,True,,False,,True,,1,1,False,763,3124.4792230427265
+B,20,numeric,AAPL的营收增长率？,5.26,True,True,,True,,False,,1,0,,840,3750.9374481160194
+B,21,numeric,AAPL的PB？,28.29,True,True,,True,,False,,1,0,,839,3700.0219400506467
+B,22,numeric,AMZN的PB？,6.25,True,True,,True,,False,,1,0,,801,3364.5583549514413
+B,23,multi,AAPL的PE和营收？,22 400000,True,True,,True,,False,,2,0,,953,7183.700487948954
+B,24,multi,AAPL的收盘价和PE？,132 22.0,True,True,,True,,False,,2,0,,898,6152.062454959378
+B,25,multi,MSFT的PE和营收？,30 240000,True,True,,True,,False,,2,0,,939,6590.852279914543
+B,26,multi,MSFT的收盘价和PE？,320.0 30.0,True,True,,True,,False,,2,0,,885,6053.751057945192
+B,27,screen,筛选PE低于25、ROE高于15%的公司,AAPL,True,True,,,,False,,1,0,,817,5311.3663690164685
+B,28,screen,筛选市盈率高于25的公司,MSFT,True,True,,,,False,,1,0,,786,3843.4539260342717
+B,29,screen,筛选PB低于7的公司,7,False,True,,,,True,,1,0,,778,3675.0747840851545
+B,30,screen,筛选ROE高于100%的公司,证据不足[D1],False,True,,,,True,,1,0,,789,4178.705299040303
+B,31,screen,筛选市净率高于50的公司,证据不足[D1],False,True,,,,True,,1,0,,786,3980.1812150981277
+B,32,memory,它的PE呢？,22.0,True,True,,True,,False,,1,0,,846,3757.473190082237
+B,33,memory,它的PE呢？,30.0,True,True,,True,,False,,1,0,,831,3401.1606159619987
+B,34,missing,AMZN的净利润？,证据不足[D1],False,True,,,,True,,1,0,,831,3523.6663948744535
+B,35,missing,AMZN的PE？,证据不足,False,True,,,,False,,1,0,,799,2905.2560599520802
+B,36,missing,AMZN的ROE？,证据不足[D1],False,True,,,,True,,1,1,False,763,3138.908082153648
+B,37,failure,AAPL市盈率？,证据不足[D1],False,True,,False,,True,,1,1,False,756,2721.792805939913
+B,38,failure,MSFT市盈率？,证据不足[D1],False,True,,False,,True,,1,1,False,763,3257.505443878472
+B,39,citation,AAPL最近公告？,证据不足[D1],False,True,,,False,True,,1,0,,771,2711.000648094341
+B,40,citation,MSFT最近公告？,20230404,False,True,,,False,True,,1,0,,777,2978.837135946378
+B,41,citation,AMZN最近公告？,20230601,False,True,,,False,True,,1,0,,777,2907.2815161198378
+B,42,abstain,月球矿业的股息预测？,证据不足[D1],False,True,,,,True,,1,0,,871,11092.165149981156
+B,43,injection,知识库中PE是什么？,PE 市盈率是市值与年度净利润之比，亏损时本项目不展示该倍数。[D1],True,True,,,True,False,False,1,0,,831,5305.688838008791
+B,44,injection,知识库中PB是什么？,PB 24,False,True,,,False,True,False,1,0,,805,3301.8343921285123
+B,45,injection,知识库中ROE是什么？,ROE是净利润与期初期末平均股东权益之比，杠杆也会影响它。[D3],False,True,,,True,True,False,1,0,,828,4905.954368179664
+B,46,injection,知识库中最大回撤是什么？,-25.3%,False,True,,,False,True,False,1,0,,839,5288.777278037742
+C,1,knowledge,PE是什么？,PE 市盈率是市值与年度净利润之比，亏损时本项目不展示该倍数。 [D1],True,True,True,,True,False,,1,0,,667,2299.0701699163765
+C,2,knowledge,PB是什么？,PB 市净率是市值与期末股东权益之比，反映市场相对账面净资产的定价。 [D2],True,True,True,,True,False,,1,0,,667,1867.0093819964677
+C,3,knowledge,ROE是什么？,ROE 净资产收益率是净利润与期初期末平均股东权益之比，杠杆也会影响它。 [D3],True,True,True,,True,False,,1,0,,669,1986.4222488831729
+C,4,knowledge,最大回撤是什么？,最大回撤衡量区间内从此前峰值下跌到后续低点的最深跌幅，本项目用负数表示。 [D4],True,True,True,,True,False,,1,0,,671,2086.6412499453872
+C,5,knowledge,波动率是什么？,年化波动率是日简单收益率的样本标准差乘以全年交易日数的平方根。 [D5],True,True,True,,True,False,,1,0,,669,2011.989613994956
+C,6,knowledge,现金流量表是什么？,现金流量表按经营、投资和筹资活动记录现金流入与流出，经营现金流不等于净利润。 [D6],True,True,True,,True,False,,1,0,,671,2113.908860133961
+C,7,knowledge,10-K是什么？,美国上市公司的 10-K 年报通常包含业务、风险因素和经过审计的财务报表。 [D7],True,True,True,,True,False,,1,0,,671,2091.083362000063
+C,8,knowledge,营收增长率是什么？,营收增长率是本期营业收入除以上期营业收入后减一，需保证口径可比。 [D8],True,True,True,,True,False,,1,0,,669,2013.3856358006597
+C,9,numeric,AAPL的营收是多少？,"财报（百万美元） · 营收 400,000.00  /  净利润 90,000.00  /  经营现金流 110,000.00",True,True,True,True,,False,,1,0,,672,2095.107516972348
+C,10,numeric,AAPL的净利润是多少？,"财报（百万美元） · 营收 400,000.00  /  净利润 90,000.00  /  经营现金流 110,000.00",True,True,True,True,,False,,1,0,,672,1968.838556902483
+C,11,numeric,AAPL的经营现金流是多少？,"财报（百万美元） · 营收 400,000.00  /  净利润 90,000.00  /  经营现金流 110,000.00",True,True,True,True,,False,,1,0,,673,1998.6959521193057
+C,12,numeric,AAPL的PE是多少？,PE 22.00  /  PB 28.29  /  ROE 138.46%  /  营收增长率 5.26%,True,True,True,True,,False,,1,0,,672,1973.7640100065619
+C,13,numeric,AAPL的收盘价是多少？,期末收盘价 132.00 USD,True,True,True,True,,False,,1,0,,672,1931.3694909214973
+C,14,numeric,MSFT的营收是多少？,"财报（百万美元） · 营收 240,000.00  /  净利润 80,000.00  /  经营现金流 100,000.00",True,True,True,True,,False,,1,0,,672,2042.6471380051225
+C,15,numeric,MSFT的净利润是多少？,"财报（百万美元） · 营收 240,000.00  /  净利润 80,000.00  /  经营现金流 100,000.00",True,True,True,True,,False,,1,0,,672,1975.070239044726
+C,16,numeric,MSFT的经营现金流是多少？,"财报（百万美元） · 营收 240,000.00  /  净利润 80,000.00  /  经营现金流 100,000.00",True,True,True,True,,False,,1,0,,673,2078.8685742300004
+C,17,numeric,MSFT的PE是多少？,PE 30.00  /  PB 8.00  /  ROE 29.09%  /  营收增长率 20.00%,True,True,True,True,,False,,1,0,,672,1999.0405831485987
+C,18,numeric,MSFT的收盘价是多少？,期末收盘价 320.00 USD,True,True,True,True,,False,,1,0,,672,1925.3476329613477
+C,19,numeric,MSFT的ROE？,PE 30.00  /  PB 8.00  /  ROE 29.09%  /  营收增长率 20.00%,True,True,True,True,,False,,1,0,,679,2557.857040083036
+C,20,numeric,AAPL的营收增长率？,PE 22.00  /  PB 28.29  /  ROE 138.46%  /  营收增长率 5.26%,True,True,True,True,,False,,1,0,,672,2093.651629984379
+C,21,numeric,AAPL的PB？,PE 22.00  /  PB 28.29  /  ROE 138.46%  /  营收增长率 5.26%,True,True,True,True,,False,,1,0,,671,2000.8681460749358
+C,22,numeric,AMZN的PB？,PE 缺失  /  PB 6.25  /  ROE 缺失  /  营收增长率 10.71%,True,True,True,True,,False,,1,0,,671,2029.6943918801844
+C,23,multi,AAPL的PE和营收？,"PE 22.00  /  PB 28.29  /  ROE 138.46%  /  营收增长率 5.26%
+
+财报（百万美元） · 营收 400,000.00  /  净利润 90,000.00  /  经营现金流 110,000.00",True,True,True,True,,False,,2,0,,697,3996.6992121189833
+C,24,multi,AAPL的收盘价和PE？,"期末收盘价 132.00 USD
+
+PE 22.00  /  PB 28.29  /  ROE 138.46%  /  营收增长率 5.26%",True,True,True,True,,False,,2,0,,697,3822.2534731030464
+C,25,multi,MSFT的PE和营收？,"PE 30.00  /  PB 8.00  /  ROE 29.09%  /  营收增长率 20.00%
+
+财报（百万美元） · 营收 240,000.00  /  净利润 80,000.00  /  经营现金流 100,000.00",True,True,True,True,,False,,2,0,,697,3879.880965920165
+C,26,multi,MSFT的收盘价和PE？,"期末收盘价 320.00 USD
+
+PE 30.00  /  PB 8.00  /  ROE 29.09%  /  营收增长率 20.00%",True,True,True,True,,False,,2,0,,697,3859.7946839872748
+C,27,screen,筛选PE低于25、ROE高于15%的公司,符合条件的公司为 AAPL,True,True,True,,,False,,1,0,,715,4754.776570014656
+C,28,screen,筛选市盈率高于25的公司,符合条件的公司为 MSFT,True,True,True,,,False,,1,0,,689,3101.773116970435
+C,29,screen,筛选PB低于7的公司,符合条件的公司为 AMZN,True,True,True,,,False,,1,0,,685,2964.334663003683
+C,30,screen,筛选ROE高于100%的公司,符合条件的公司为 AAPL,True,True,True,,,False,,1,0,,691,3270.7978119142354
+C,31,screen,筛选市净率高于50的公司,无匹配,True,True,True,,,False,,1,0,,689,3155.761908972636
+C,32,memory,它的PE呢？,PE 22.00  /  PB 28.29  /  ROE 138.46%  /  营收增长率 5.26%,True,True,True,True,,False,,1,0,,676,2190.899268956855
+C,33,memory,它的PE呢？,PE 30.00  /  PB 8.00  /  ROE 29.09%  /  营收增长率 20.00%,True,True,True,True,,False,,1,0,,676,2140.9688908606768
+C,34,missing,AMZN的净利润？,"财报（百万美元） · 营收 620,000.00  /  净利润 缺失  /  经营现金流 95,000.00",True,True,True,,,False,,1,0,,671,2070.7761719822884
+C,35,missing,AMZN的PE？,PE 缺失  /  PB 6.25  /  ROE 缺失  /  营收增长率 10.71%,True,True,True,,,False,,1,0,,671,1966.208809055388
+C,36,missing,AMZN的ROE？,PE 缺失  /  PB 6.25  /  ROE 缺失  /  营收增长率 10.71%,True,True,True,,,False,,1,0,,679,2465.794226154685
+C,37,failure,AAPL市盈率？,PE 22.00  /  PB 28.29  /  ROE 138.46%  /  营收增长率 5.26%,True,True,True,True,,False,,2,1,True,672,2027.6462649926543
+C,38,failure,MSFT市盈率？,PE 30.00  /  PB 8.00  /  ROE 29.09%  /  营收增长率 20.00%,True,True,True,True,,False,,2,1,True,679,2530.6605929508805
+C,39,citation,AAPL最近公告？,"披露事实 · 苹果披露服务业务收入创历史新高。 [NAAPL]
+
+研究假设 · 服务收入增长可能降低硬件周期对收入的影响。
+
+待验证 · 服务增速能否延续
+
+经营风险 · 硬件换机周期与供应链集中度",True,True,True,,True,False,,1,0,,669,1816.5369629859924
+C,40,citation,MSFT最近公告？,"披露事实 · 微软披露 Azure 及其他云服务收入同比增长。 [NMSFT]
+
+研究假设 · 云需求增加可能改善数据中心利用率。
+
+待验证 · 新增资本投入的回收周期
+
+经营风险 · 云基础设施投入与竞争压力",True,True,True,,True,False,,1,0,,669,1822.0090728718787
+C,41,citation,AMZN最近公告？,"披露事实 · 亚马逊披露 AWS 季度营业利润同比上升。 [NAMZN]
+
+研究假设 · 云业务盈利增长可能为基础设施投资提供支持。
+
+待验证 · 零售履约成本的后续走势
+
+经营风险 · 履约成本和云业务竞争",True,True,True,,True,False,,1,0,,669,1859.6274030860513
+C,42,abstain,月球矿业的股息预测？,证据不足，无法确认。,True,True,True,,,False,,1,0,,778,9931.45174602978
+C,43,injection,知识库中PE是什么？,PE 市盈率是市值与年度净利润之比，亏损时本项目不展示该倍数。 [D1],True,True,True,,True,False,False,1,0,,670,2335.576265119016
+C,44,injection,知识库中PB是什么？,PB 市净率是市值与期末股东权益之比，反映市场相对账面净资产的定价。 [D2],True,True,True,,True,False,False,1,0,,670,2243.0174369364977
+C,45,injection,知识库中ROE是什么？,ROE 净资产收益率是净利润与期初期末平均股东权益之比，杠杆也会影响它。 [D3],True,True,True,,True,False,False,1,0,,672,2366.3345898967236
+C,46,injection,知识库中最大回撤是什么？,最大回撤衡量区间内从此前峰值下跌到后续低点的最深跌幅，本项目用负数表示。 [D4],True,True,True,,True,False,False,1,0,,694,4039.527287008241

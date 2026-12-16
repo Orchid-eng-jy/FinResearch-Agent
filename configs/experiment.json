@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:7b",
+  "ollama_digest_prefix": "845dbda0ea48",
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 4096,
+  "num_gpu": 0,
+  "num_thread": 10,
+  "num_predict_plan": 128,
+  "num_predict_answer_ab": 55,
+  "source": "offline",
+  "retrieval": "BAAI/bge-small-zh-v1.5 + FAISS + BM25 + RRF",
+  "model_safetensors_sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+  "repetitions_per_case": 1,
+  "groups": ["A", "B", "C"],
+  "task_file": "evaluation/tasks.json"
+}

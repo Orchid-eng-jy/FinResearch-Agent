@@ -1,0 +1,48 @@
+html,body,p,h1,h2,h3,button{font-family:Inter,"Noto Sans CJK SC",sans-serif}
+#MainMenu,footer,[data-testid="stToolbar"],[data-testid="stDecoration"]{display:none}
+header[data-testid="stHeader"]{background:transparent;height:0}
+.block-container{max-width:1280px;padding:2.4rem 3.3rem 3rem}
+[data-testid=stSidebar]{background:#102339;min-width:246px!important;max-width:246px!important}
+[data-testid=stSidebar] [data-testid=stSidebarContent]{padding-top:0}
+[data-testid=stSidebar] [data-testid=stSidebarUserContent]{padding:0 1px}
+[data-testid=stSidebar] p,[data-testid=stSidebar] label,[data-testid=stSidebar] small,[data-testid=stSidebar] summary,[data-testid=stSidebar] span{color:#c3d0dd}
+[data-testid=stSidebar] [data-testid=stRadio] label{padding:9px 14px;border-radius:8px;margin:2px 0;width:100%;cursor:pointer}
+[data-testid=stSidebar] [role=radiogroup]{gap:3px}
+[data-testid=stSidebar] [role=radiogroup] label>div:first-child{display:none}
+[data-testid=stSidebar] [role=radiogroup] label:has(input:checked){background:#204456;box-shadow:inset 3px 0 #56daba}
+[data-testid=stSidebar] [role=radiogroup] label:has(input:checked) p{color:#91efd9;font-weight:600}
+[data-testid=stSidebar] [role=radiogroup] p{font-size:15px;white-space:pre}
+[data-testid=stSidebar] hr{border-color:#32445a;margin:14px 0}
+[data-testid=stSidebar] [data-testid=stExpander]{border-color:#425168}
+.brand{font-family:Arial,sans-serif;font-weight:700;font-size:21px;color:white;letter-spacing:-.5px;display:flex;align-items:center;gap:10px;margin-bottom:30px}
+.mark{width:34px;height:34px;background:#65dcc1;display:inline-flex;justify-content:center;gap:3px;align-items:flex-end;padding:8px;border-radius:10px}
+.mark i{width:4px;background:#123444;border-radius:2px}
+.rail,.kicker{font:bold 11px Arial;letter-spacing:2px;color:#7891a9}
+.kicker{color:#08786b;letter-spacing:1.8px}
+.heading{display:flex;align-items:center;justify-content:space-between;margin:4px 0 12px;gap:16px}
+.title{font-size:30px;letter-spacing:-.7px;font-weight:750;line-height:1.5;margin:6px 0}
+.description,.note{color:#637489;font-size:14px;line-height:1.8}
+.badge{font-size:12px;white-space:nowrap;background:#e1f2eb;color:#08705e;border-radius:30px;padding:7px 13px;font-weight:600}
+[data-testid=stVerticalBlockBorderWrapper],[data-testid=stLayoutWrapper] > [data-testid=stVerticalBlock]:first-child{border-color:#e0e6ed}
+[data-testid=stLayoutWrapper]>[data-testid=stVerticalBlock]{background:white;border-color:#e0e6ed!important;border-radius:14px;padding:20px}
+[data-testid=stMetricLabel] p{font-size:13px;color:#68768a}
+[data-testid=stMetricValue]{font-size:27px;letter-spacing:-.8px;font-weight:650}
+[data-testid=stButton] button,[data-testid=stFormSubmitButton] button{border-radius:8px;min-height:42px}
+[data-testid=stForm]{background:white;border-radius:14px;padding:20px;border:1px solid #dee6ed}
+[data-testid=stForm] input{background:#f3f6f8}
+[data-baseweb=input]{border-radius:8px}
+.hero{font-size:20px;font-weight:650;letter-spacing:-.4px}
+.ticker{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:#193047;font-size:17px}
+.ticknote{font-size:12px;font-weight:400;color:#718398}
+.up{color:#087968}.down{color:#b54e39}
+.chg{font:600 14px Arial}
+h3{font-size:19px!important;letter-spacing:-.2px!important}
+[data-testid=stExpander]{background:transparent}
+@media(max-width:760px){.block-container{padding:3rem 1rem 2rem}.heading{display:block}.title{font-size:24px}.badge{display:inline-block;margin-top:8px}}
+[data-testid=stSidebarHeader]{height:3rem}
+[data-testid=stSidebar] [data-testid=stCheckbox] svg{color:#a6bdcc}
+[data-testid=stSidebar] [data-testid=stCheckbox] label>span:first-child{background-color:#455971}
+[data-testid=stSidebar] [data-testid=stCheckbox] label:has(input:checked)>span:first-child{background:#0a9c88}
+[data-testid=stSidebar] [data-testid=stExpander] details{border-color:#395167}
+[data-testid=stSidebar] [data-testid=stButton] p{color:#18334d}
+[data-testid=stSidebar] [data-testid=stSidebarUserContent]{margin-top:-10px}
